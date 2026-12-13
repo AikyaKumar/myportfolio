@@ -1,0 +1,5 @@
+.numbers{padding:30px 0 10px}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.num{padding:22px 20px;text-align:left}
+.num b{display:block;font:700 clamp(30px,4vw,44px)/1 "Space Grotesk",sans-serif;color:var(--sky)}
+.num span{display:block;margin-top:8px;font-size:14px;color:var(--muted)}

@@ -1,0 +1,25 @@
+.beyond{display:grid;grid-template-columns:minmax(260px,.8fr) 1.4fr;gap:26px;align-items:start}
+.polas{position:relative;min-height:560px}
+.pola{position:absolute;width:58%;padding:10px 10px 38px;background:#fff;border-radius:6px;box-shadow:0 22px 40px -18px rgba(0,0,0,.55);transition:transform .4s,z-index 0s;color:#33384d;font:500 14px "Space Grotesk",sans-serif;text-align:center}
+.pola img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px;background:#dfe6f5}
+.pola figcaption{position:absolute;left:0;right:0;bottom:10px}
+.pola.p1{left:0;top:0;transform:rotate(-5deg)}
+.pola.p2{right:0;top:270px;transform:rotate(4deg);width:56%}
+.pola:hover{transform:rotate(0) scale(1.06);z-index:5}
+.bgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.bc{padding:22px}
+.bc h3{font-size:20px;color:var(--head);margin-bottom:6px}
+.bc p{font-size:15px;color:var(--muted)}
+.bc.wide{grid-column:span 2}
+.sat{display:flex;gap:18px;align-items:center}
+.sat svg{flex:none;width:96px;height:96px;cursor:pointer}
+.sat svg .rg{transform-origin:50% 50%;animation:wob 8s ease-in-out infinite}
+@keyframes wob{50%{transform:rotate(-16deg)}}
+.paint{margin-top:12px;border-radius:12px;border:1px dashed var(--line);height:120px;position:relative;overflow:hidden;touch-action:none}
+.paint canvas{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
+.paint span{position:absolute;left:12px;top:8px;font-size:12px;color:var(--muted);pointer-events:none}
+.duo b.v{display:block;font:700 34px "Space Grotesk";color:var(--sky);line-height:1}
+.duo .stats{display:flex;gap:28px;margin:12px 0}
+.duo .stats span{font-size:13px;color:var(--muted)}
+.flame{display:inline-block;animation:flick 1.6s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes flick{50%{transform:scale(1.15) rotate(-4deg)}}

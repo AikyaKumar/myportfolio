@@ -1,0 +1,32 @@
+/* Colour tokens for both backgrounds: "dark" (night sky) and "gold" (golden sky). */
+/* ===== Theme tokens: "dark" = space (default), "gold" = cream with falling golden stars ===== */
+:root{
+  --space:#070b1a;--r:14px;--page:#070b1a;
+  --text:#e6ecfb;--head:#fff;--lead:#b9c5e6;--soft:#cfd9f5;--foot:#8d9bc4;
+  --ink:#e6ecfb;--muted:#aab6d8;
+  --card:rgba(12,18,42,.55);--line:rgba(140,165,230,.25);
+  --sky:#7fa8ff;--glow:#9cc2ff;--accent:#8db4f0;--accent2:#8db4f0;--lk:#9cc2ff;
+  --chip-bg:rgba(141,180,240,.14);--chip-fg:#cfe0ff;--chip-sk-bg:rgba(143,211,176,.16);--chip-sk-fg:#a6e8c6;
+  --badge-bg:rgba(74,222,128,.15);--badge-fg:#6ee7a0;
+  --vis-bg:rgba(255,255,255,.05);--dh-bg:rgba(141,180,240,.10);
+  --nav-bg:rgba(7,11,26,.82);--tagline:#3b4a7a;--thover:rgba(255,255,255,.1);
+  --btn-line:#fff;--btn-fg:#fff;--btn-main-bg:#fff;--btn-main-fg:#070b1a;
+  --pill-bg:rgba(12,18,42,.5);--pd-a:#8db4f0;--pd-t:#9cc2ff;--ps-a:#8fd3b0;--ps-t:#8fd3b0;--pall:#cfd9f5;--pill-on-fg:#070b1a;--pall-on:#070b1a;
+  --shadow:0 20px 44px -22px rgba(0,0,0,.6);
+  --hshadow:0 30px 56px -20px rgba(47,111,237,.35),0 8px 20px rgba(0,0,0,.4);--hborder:rgba(156,194,255,.5);
+}
+:root[data-theme="gold"]{
+  --page:#e4e2dc;
+  --text:#2a2f45;--head:#14213d;--lead:#4a5470;--soft:#34405f;--foot:#6b6a60;
+  --ink:#1f2a44;--muted:#4f5a78;
+  --card:rgba(255,255,255,.6);--line:rgba(130,110,60,.28);
+  --sky:#2f5fd0;--glow:#8a5a00;--accent:#8f6410;--accent2:#c9a24a;--lk:#7a5200;
+  --chip-bg:rgba(201,162,74,.18);--chip-fg:#5c4208;--chip-sk-bg:rgba(43,122,85,.12);--chip-sk-fg:#1f6b49;
+  --badge-bg:rgba(21,115,71,.12);--badge-fg:#157347;
+  --vis-bg:rgba(255,255,255,.55);--dh-bg:rgba(201,162,74,.16);
+  --nav-bg:rgba(250,248,242,.8);--tagline:rgba(20,33,61,.3);--thover:rgba(20,33,61,.08);
+  --btn-line:#14213d;--btn-fg:#14213d;--btn-main-bg:#14213d;--btn-main-fg:#fff;
+  --pill-bg:rgba(255,255,255,.6);--pd-a:#c9a24a;--pd-t:#7a5200;--ps-a:#7cc3a0;--ps-t:#1f6b49;--pall:#14213d;--pill-on-fg:#14213d;--pall-on:#fff;
+  --shadow:0 20px 44px -24px rgba(90,70,20,.4);
+  --hshadow:0 30px 56px -22px rgba(150,110,20,.35),0 8px 20px rgba(90,70,20,.15);--hborder:rgba(201,162,74,.7);
+}

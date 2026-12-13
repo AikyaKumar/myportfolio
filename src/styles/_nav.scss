@@ -1,0 +1,8 @@
+nav{position:fixed;inset:0 0 auto;z-index:100;display:flex;align-items:center;gap:16px;padding:14px 24px;background:var(--nav-bg);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--head)}
+nav b{font-family:"Space Grotesk";font-size:18px;margin-right:auto;text-decoration:none;color:var(--head)}
+nav div a{color:var(--soft);text-decoration:none;margin-left:20px;font-size:15px;padding-bottom:3px;border-bottom:2px solid transparent}
+nav div a:hover,nav div a.on{color:var(--head);border-bottom-color:var(--accent2)}
+.prog{position:fixed;top:0;left:0;height:3px;width:0;z-index:101;background:linear-gradient(90deg,var(--accent2),var(--sky))}
+.theme{display:inline-flex;align-items:center;gap:8px;font:600 13px "IBM Plex Sans",sans-serif;padding:7px 14px;border-radius:999px;border:1.5px solid var(--tagline);background:transparent;color:var(--head);cursor:pointer;white-space:nowrap}
+.theme:hover{background:var(--thover)}
+.theme .ti{font-size:15px;line-height:1}
