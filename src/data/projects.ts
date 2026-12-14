@@ -11,7 +11,7 @@ export const projects: Project[] = [
   "id": "thesis",
   "short": "Network & Demand GNN",
   "dom": "air",
-  "tag": "Master thesis · Lufthansa Group",
+  "tag": "Master thesis · Lufthansa Groups",
   "n": "Airline Network & Passenger Demand Analytics",
   "d": "Joined global flight schedules with ticketing data into one heterogeneous graph and trained an inductive GraphSAGE model to forecast passenger demand.",
   "big": "0.846",
