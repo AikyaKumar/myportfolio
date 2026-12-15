@@ -55,7 +55,7 @@ export default function App() {
         <Beyond onOpen={openProject} />
         <Contact />
       </main>
-      <footer>© 2026 Aikya Sira Kumar · Built with React, TypeScript and SCSS</footer>
+      <footer>© 2026 Aikya Sira Kumar</footer>
       <ProjectDialog id={open} onClose={closeProject} onNav={openProject} />
     </>
   );
