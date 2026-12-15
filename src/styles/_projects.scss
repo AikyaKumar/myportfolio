@@ -1,7 +1,7 @@
 .filters{margin-bottom:8px}.frow{display:flex;gap:12px;align-items:flex-start;margin:10px 0}
-.frow>b{min-width:64px;padding-top:7px;font-size:12px;color:var(--lead);text-transform:uppercase;letter-spacing:.06em}
+.frow>b{min-width:64px;padding-top:7px;font-size:13.5px;color:var(--lead);text-transform:uppercase;letter-spacing:.06em}
 .frow>div{display:flex;flex-wrap:wrap;gap:8px}
-.pill{font:600 14px "IBM Plex Sans",sans-serif;padding:6px 14px;border-radius:999px;border:1.5px solid var(--a);color:var(--t,var(--a));background:var(--pill-bg);cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.pill{font:600 15.5px "IBM Plex Sans",sans-serif;padding:6px 14px;border-radius:999px;border:1.5px solid var(--a);color:var(--t,var(--a));background:var(--pill-bg);cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .pill[data-k=d]:not([data-id=all]){--a:var(--pd-a);--t:var(--pd-t)}
 .pill[data-k=s]:not([data-id=all]){--a:var(--ps-a);--t:var(--ps-t)}
 .pill[data-id=all]{--a:var(--pall)!important;--t:var(--pall)}
@@ -9,24 +9,24 @@
 .pill.on{background:var(--a);color:var(--pill-on-fg)}
 .pill[data-id=all].on{color:var(--pall-on)}
 .pill:disabled{opacity:.35;cursor:not-allowed}
-#fcount{font-size:14px;color:var(--lead);margin:12px 0 22px}
+#fcount{font-size:15.5px;color:var(--lead);margin:12px 0 22px}
 .pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .pcard{position:relative;display:flex;flex-direction:column;text-align:left;padding:0;cursor:pointer;overflow:hidden;border-radius:18px;transition:transform .3s,box-shadow .3s,border-color .3s}
 .pcard:hover{transform:translateY(-6px);border-color:var(--hborder);box-shadow:var(--hshadow)}
 .pcard .top{display:flex;justify-content:space-between;align-items:center;padding:16px 20px 0}
-.pcard .dm{font-size:12px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.07em}
+.pcard .dm{font-size:13.5px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.07em}
 .pcard .em{font-size:22px}
 .pcard .metric{padding:14px 20px 0}
 .pcard .metric b{display:block;font:700 clamp(34px,3.4vw,46px)/1 "Space Grotesk",sans-serif;color:var(--sky)}
-.pcard .metric span{font-size:13px;color:var(--muted)}
+.pcard .metric span{font-size:14.5px;color:var(--muted)}
 .pcard .bd{padding:12px 20px 18px;display:flex;flex-direction:column;flex:1}
 .pcard h4{font-size:20px;color:var(--head);margin-bottom:6px}
-.pcard .d{font-size:14.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.pcard .go{margin-top:auto;padding-top:14px;font-size:14px;font-weight:600;color:var(--lk)}
+.pcard .d{font-size:16px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pcard .go{margin-top:auto;padding-top:14px;font-size:15.5px;font-weight:600;color:var(--lk)}
 .pcard .go::after{content:" →";transition:margin .2s}.pcard:hover .go::after{margin-left:6px}
 .pcard.big{grid-column:span 2}
 .pcard.big .strip{display:flex;gap:6px;padding:0 20px;flex-wrap:wrap}
-.strip span{font-size:12px;padding:3px 10px;border-radius:8px;border:1px dashed var(--line);color:var(--muted)}
+.strip span{font-size:13.5px;padding:3px 10px;border-radius:8px;border:1px dashed var(--line);color:var(--muted)}
 .strip span+span::before{content:"→ ";color:var(--accent2)}
-.flag{position:absolute;right:16px;top:14px;font-size:11px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--accent2);color:#14213d;letter-spacing:.05em}
+.flag{position:absolute;right:16px;top:14px;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--accent2);color:#14213d;letter-spacing:.05em}
 .pcard.big .top{padding-right:100px}
