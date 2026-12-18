@@ -236,6 +236,7 @@ export function Beyond({ onOpen }: { onOpen: (id: string) => void }) {
         <div className="beyond">
           <div className="polas">
             <figure className="pola p1"><img src={asset('autumn.jpeg')} alt="Aikya walking among autumn trees" loading="lazy" /><figcaption>Autumn walks</figcaption></figure>
+            <figure className="pola p3"><img src={asset('joy.jpeg')} alt="Aikya hugging a blue lamp post and laughing" loading="lazy" /><figcaption>Little joys</figcaption></figure>
             <figure className="pola p2"><img src={asset('germany.jpeg')} alt="Aikya on a sunny hillside path in a German valley" loading="lazy" /><figcaption>Exploring Germany</figcaption></figure>
           </div>
           <div className="bgrid">

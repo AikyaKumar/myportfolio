@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { projects } from '../data/projects';
 import { DOMAINS, SKILLS } from '../data/story';
 import { useInView } from '../hooks/useInView';
+import { DepthChart } from './DepthChart';
 import type { DomainId, Project, SkillId } from '../types';
 
 const domainBy = Object.fromEntries(DOMAINS.map((d) => [d.id, d]));
@@ -38,14 +39,15 @@ export function Projects({ onOpen }: { onOpen: (id: string) => void }) {
   const has = (d: DomainId | 'all', s: SkillId | 'all') =>
     projects.some((p) => (d === 'all' || p.dom === d) && (s === 'all' || p.sk.includes(s)));
   const match = (p: Project) => (fd === 'all' || p.dom === fd) && (fs === 'all' || p.sk.includes(fs));
+  const [view, setView] = useState<'depth' | 'cards'>('depth');
   const count = useMemo(() => projects.filter(match).length, [fd, fs]); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <section id="work">
       <div className="wrap">
         <p className="eyebrow">Mission log</p>
-        <h2>Proof, not promises: <span className="acc">{projects.length} missions</span></h2>
-        <p className="lead">Each card leads with its headline number. Open one for the story: the problem, the pipeline, the result. Filter by domain, by skill, or both.</p>
+        <h2>I don’t stop at the surface: <span className="acc">{projects.length} missions</span></h2>
+        <p className="lead">Each column is a project, drilled from raw data down to result. One block is one concrete thing I did. Pick a column and follow it down.</p>
         <div className="filters">
           <div className="frow">
             <b>Domain</b>
@@ -73,9 +75,15 @@ export function Projects({ onOpen }: { onOpen: (id: string) => void }) {
           </div>
           <p id="fcount">{count} {count === 1 ? 'mission' : 'missions'}{fd !== 'all' || fs !== 'all' ? ' match your filters' : ''}</p>
         </div>
-        <div className="pgrid">
-          {projects.map((p, i) => <Card key={p.id} p={p} i={i} hidden={!match(p)} onOpen={onOpen} />)}
+        <div className="vswitch" role="group" aria-label="Choose a view">
+          <button type="button" aria-pressed={view === 'depth'} onClick={() => setView('depth')}>Depth view</button>
+          <button type="button" aria-pressed={view === 'cards'} onClick={() => setView('cards')}>Cards</button>
         </div>
+        {view === 'depth' ? <DepthChart match={match} onOpen={onOpen} /> : (
+          <div className="pgrid">
+            {projects.map((p, i) => <Card key={p.id} p={p} i={i} hidden={!match(p)} onOpen={onOpen} />)}
+          </div>
+        )}
       </div>
     </section>
   );

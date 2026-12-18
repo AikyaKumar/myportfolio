@@ -2,6 +2,7 @@ export interface FlowStep { n: string; c: string[] }
 export interface Project {
   id: string;
   short: string;
+  dig: string;
   dom: DomainId;
   tag: string;
   n: string;
