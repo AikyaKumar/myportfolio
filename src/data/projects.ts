@@ -475,7 +475,7 @@ export const projects: Project[] = [
   "dig": "I audited the data before modelling, then built a dashboard so anyone can retrain the classifier.",
   "short": "Exoplanet Classifier",
   "dom": "space",
-  "tag": "NASA Space Apps hackathon",
+  "tag": "NASA Space Apps Challenge 2025 · Global hackathon",
   "n": "Exoplanet Classifier",
   "d": "Decision-tree and ensemble classifiers on NASA Kepler transit data, with a web tool to retrain interactively.",
   "big": "3",
