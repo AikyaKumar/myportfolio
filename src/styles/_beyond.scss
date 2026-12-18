@@ -40,3 +40,12 @@
 .sky-btn{padding:5px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--pill-bg);cursor:pointer;font-size:17px;color:var(--soft)}
 .sky-btn:hover{border-color:var(--accent2)}
 .sky-note{font-size:15.5px;color:var(--muted);margin-left:auto}
+
+/* three photos spread over the full height of the column beside them */
+.polas{display:flex;flex-direction:column;justify-content:space-between;gap:28px;align-self:stretch}
+.polas .pola{position:relative;top:auto;left:auto;right:auto;width:60%}
+.polas .pola.p2{align-self:flex-end;width:58%}
+.polas .pola.p3{align-self:center;transform:rotate(3deg)}
+.polas .pola.p2{transform:rotate(-3deg)}
+.polas .pola:hover{transform:rotate(0) scale(1.06)}
+@media(max-width:980px){.polas{min-height:0}}

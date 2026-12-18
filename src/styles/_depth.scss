@@ -1,0 +1,48 @@
+/* "Depth view" of the projects: drill cores above, the chosen project's descent below. */
+.vswitch{display:inline-flex;gap:4px;padding:4px;margin-bottom:16px;border:1px solid var(--line);border-radius:999px}
+.vswitch button{font:600 14.5px "IBM Plex Sans",sans-serif;border:0;border-radius:999px;padding:6px 16px;background:none;color:var(--lead);cursor:pointer}
+.vswitch button[aria-pressed=true]{background:var(--btn-main-bg);color:var(--btn-main-fg)}
+.depth{--l0:color-mix(in srgb,var(--sky) 35%,transparent);--l1:color-mix(in srgb,var(--sky) 55%,transparent);--l2:color-mix(in srgb,var(--sky) 75%,transparent);--l3:var(--sky);--gem:#ffd977;display:grid;gap:20px}
+.cores{border-radius:18px;padding:18px 16px 12px;overflow-x:auto}
+.shafts{display:grid;grid-template-columns:repeat(14,minmax(58px,1fr));gap:6px}
+.shaft{display:flex;flex-direction:column;align-items:center;padding:6px 2px 8px;border:1px solid transparent;border-radius:12px;background:none;color:var(--muted);cursor:pointer;font:600 12px/1.25 "IBM Plex Sans",sans-serif;transition:opacity .3s,background .2s}
+.shaft:hover:not(:disabled){background:var(--thover)}
+.shaft.on{border-color:var(--hborder);background:var(--chip-bg);color:var(--head)}
+.shaft:disabled{opacity:.18;cursor:default}
+.nm{height:92px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding-bottom:8px;border-bottom:2px solid var(--line);align-self:stretch}
+.nm i{font-style:normal;font-size:18px}
+.core{display:flex;flex-direction:column;gap:5px;width:22px;padding-top:4px;clip-path:inset(0 0 100% 0);transition:clip-path .8s ease-out}
+.cores.in .core{clip-path:inset(0 0 -10px 0)}
+.layer{display:flex;flex-direction:column;gap:2px}
+.layer span{height:9px;border-radius:3px}
+.l0>span{background:var(--l0)}.l1>span{background:var(--l1)}.l2>span{background:var(--l2)}.l3>span{background:var(--l3)}
+.layer span.gem,.key i.gem{background:var(--gem);box-shadow:0 0 8px var(--gem)}
+.cnt{margin-top:8px;font-size:13px}
+.key{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;font-size:13px;color:var(--muted);margin-top:8px}
+.key span{display:inline-flex;align-items:center;gap:5px}
+.key i{width:11px;height:11px;border-radius:3px}
+.key .l0{background:var(--l0)}.key .l1{background:var(--l1)}.key .l2{background:var(--l2)}.key .l3{background:var(--l3)}
+.dive{display:grid;grid-template-columns:2fr 3fr;gap:28px;padding:26px;border-radius:18px}
+.story{display:flex;flex-direction:column;align-items:flex-start}
+.dive .meta{font-size:13.5px;color:var(--accent);font-weight:700}
+.dive h3{font-size:24px;line-height:1.25;color:var(--head);margin:6px 0 16px}
+.dive .hnum b{display:block;font:700 46px/1 "Space Grotesk",sans-serif;color:var(--sky)}
+.dive .hnum span{font-size:14.5px;color:var(--muted)}
+.dive h4{margin:20px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--accent)}
+.dive .dig{font-size:18px;color:var(--head);border-left:3px solid var(--gem);padding-left:12px;margin-bottom:20px}
+.dive .nav2{display:flex;gap:16px;margin-top:auto;padding-top:18px}
+.dive .nav2 button{background:none;border:0;padding:0;color:var(--lk);font:600 14.5px "IBM Plex Sans",sans-serif;cursor:pointer}
+.descent{list-style:none;margin:0;padding:0}
+.descent li{position:relative;padding:0 0 20px 34px;animation:sink .45s both}
+.descent li::before{content:"";position:absolute;left:8px;top:4px;bottom:-4px;width:6px;border-radius:3px;background:var(--line)}
+.descent li::after{content:"";position:absolute;left:3px;top:4px;width:16px;height:16px;border-radius:50%;background:var(--sky)}
+.descent li.l0::after{opacity:.45}.descent li.l1::after{opacity:.65}.descent li.l2::after{opacity:.82}
+.descent li:last-child{padding-bottom:0}.descent li:last-child::before{display:none}
+.descent b{display:block;color:var(--head);font-size:17px;margin-bottom:8px}
+.descent div{display:flex;flex-wrap:wrap;gap:6px}
+.descent span{font-size:14px;padding:4px 10px;border-radius:8px;background:var(--chip-bg);color:var(--chip-fg)}
+.descent span.gem{border:1px solid var(--gem);font-weight:700}
+:root[data-theme="gold"] .depth{--gem:#c98a00}
+@keyframes sink{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+@media(max-width:880px){.dive{grid-template-columns:1fr;padding:20px}}
+@media(prefers-reduced-motion:reduce){.core{clip-path:none}}

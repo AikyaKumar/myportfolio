@@ -9,6 +9,7 @@ import type { Project } from '../types';
 export const projects: Project[] = [
  {
   "id": "thesis",
+  "dig": "A good score on familiar airports wasn't enough. I tested on a held-out season with unseen airports, then removed hubs to see what breaks.",
   "short": "Network & Demand GNN",
   "dom": "air",
   "tag": "Master thesis · Lufthansa Groups",
@@ -78,6 +79,7 @@ export const projects: Project[] = [
  },
  {
   "id": "acs",
+  "dig": "I removed leakage, benchmarked several models and put a deployment gate in place before anything shipped.",
   "short": "ACS MLOps",
   "dom": "air",
   "tag": "Internship · Lufthansa Group",
@@ -150,6 +152,7 @@ export const projects: Project[] = [
  },
  {
   "id": "fare",
+  "dig": "I set a linear baseline first, so the Random Forest had to earn its place. It cut the error by about 83%.",
   "short": "Fare Prediction",
   "dom": "air",
   "tag": "Machine learning · Airline pricing",
@@ -212,6 +215,7 @@ export const projects: Project[] = [
  },
  {
   "id": "airdig",
+  "dig": "Tracking clicks was only half of it. Events are also filtered by what each user consented to.",
   "short": "Airline Analytics",
   "dom": "air",
   "tag": "Web analytics · Nov 2026",
@@ -275,6 +279,7 @@ export const projects: Project[] = [
  },
  {
   "id": "pharma",
+  "dig": "Reading text with OCR wasn't the finish line. I worked on giving those numbers the context of what they mean.",
   "short": "AI Agents 4 Pharma",
   "dom": "life",
   "tag": "Open source · GenAI",
@@ -335,6 +340,7 @@ export const projects: Project[] = [
  },
  {
   "id": "credit",
+  "dig": "99.2% accuracy looked great. An ablation showed it was target leakage, so I reported the honest 0.082.",
   "short": "Credit-Risk Audit",
   "dom": "rai",
   "tag": "Independent research · EU AI Act",
@@ -405,6 +411,7 @@ export const projects: Project[] = [
  },
  {
   "id": "orbit",
+  "dig": "A plot isn't proof. I added GEO-stability and Galileo-period checks, plus flags for stale data.",
   "short": "Orbit Explorer",
   "dom": "space",
   "tag": "Space Career Week 2026 · Nov 2026",
@@ -465,6 +472,7 @@ export const projects: Project[] = [
  },
  {
   "id": "exo",
+  "dig": "I audited the data before modelling, then built a dashboard so anyone can retrain the classifier.",
   "short": "Exoplanet Classifier",
   "dom": "space",
   "tag": "NASA Space Apps hackathon",
@@ -533,6 +541,7 @@ export const projects: Project[] = [
  },
  {
   "id": "sat",
+  "dig": "I checked class balance and pixel intensities first, and let that guide the augmentation and network depth.",
   "short": "Satellite Images",
   "dom": "space",
   "tag": "Computer vision · Earth observation",
@@ -593,6 +602,7 @@ export const projects: Project[] = [
  },
  {
   "id": "felicia",
+  "dig": "A game that only says you failed teaches nothing. Ours explains why the design fails.",
   "short": "FELICIA",
   "dom": "space",
   "tag": "NASA Space Apps Challenge 2026 · Global hackathon",
@@ -655,6 +665,7 @@ export const projects: Project[] = [
  },
  {
   "id": "nyc",
+  "dig": "I didn't stop at loading the data. The transformations are modelled as dbt marts behind the dashboards.",
   "short": "NYC Taxi ELT",
   "dom": "data",
   "tag": "Data engineering · GCP",
@@ -715,6 +726,7 @@ export const projects: Project[] = [
  },
  {
   "id": "event",
+  "dig": "Streaming gets messy, so each request carries a session ID that keeps stale messages out.",
   "short": "EventCast",
   "dom": "data",
   "tag": "Streaming · Team project of three",
@@ -780,6 +792,7 @@ export const projects: Project[] = [
  },
  {
   "id": "dbank",
+  "dig": "I looked from both sides: detecting risky installs, then attacking a chatbot with prompt injection.",
   "short": "GenAI Security",
   "dom": "data",
   "tag": "Deutsche Bank AI Workshop · Cybersecurity",
@@ -848,6 +861,7 @@ export const projects: Project[] = [
  },
  {
   "id": "sports",
+  "dig": "46% isn't a trophy number, and I can say why: class imbalance was the main limitation.",
   "short": "Sports NLP",
   "dom": "nlp",
   "tag": "NLP · Deep learning",
