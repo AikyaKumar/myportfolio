@@ -242,10 +242,11 @@ export function Beyond({ onOpen }: { onOpen: (id: string) => void }) {
           <div className="bgrid">
             <div className="card bc">
               <h3>🚀 NASA Space Apps</h3>
-              <p>Took part in 2025 and 2026. In 2026 our team built FELICIA and earned NASA’s “Galactic Problem Solver” certificate.</p>
+              <p>Took part in 2025 and 2026. In 2025 I built a Kepler Exoplanet Classifier. In 2026 our team built FELICIA and earned NASA’s “Galactic Problem Solver” certificate.</p>
               <div className="chips"><span>Hackathon</span><span>Space data</span></div>
-              <p style={{ marginTop: 12 }}>
-                <button className="lk" type="button" style={{ background: 'none', border: 0, cursor: 'pointer', padding: 0 }} onClick={() => onOpen('felicia')}>Open the FELICIA case study →</button>
+              <p style={{ marginTop: 12, display: 'flex', flexDirection: 'column', gap: 6 }}>
+                <button className="lk" type="button" style={{ background: 'none', border: 0, cursor: 'pointer', padding: 0, textAlign: 'left' }} onClick={() => onOpen('exo')}>Open the Exoplanet Classifier case study →</button>
+                <button className="lk" type="button" style={{ background: 'none', border: 0, cursor: 'pointer', padding: 0, textAlign: 'left' }} onClick={() => onOpen('felicia')}>Open the FELICIA case study →</button>
               </p>
             </div>
             <div className="card bc">
