@@ -4,7 +4,7 @@
 .vswitch button[aria-pressed=true]{background:var(--btn-main-bg);color:var(--btn-main-fg)}
 .depth{--l0:color-mix(in srgb,var(--sky) 35%,transparent);--l1:color-mix(in srgb,var(--sky) 55%,transparent);--l2:color-mix(in srgb,var(--sky) 75%,transparent);--l3:var(--sky);--gem:#ffd977;display:grid;gap:20px}
 .cores{border-radius:18px;padding:18px 16px 12px;overflow-x:auto}
-.shafts{display:grid;grid-template-columns:repeat(14,minmax(58px,1fr));gap:6px}
+.shafts{display:grid;grid-template-columns:repeat(15,minmax(58px,1fr));gap:6px}
 .shaft{display:flex;flex-direction:column;align-items:center;padding:6px 2px 8px;border:1px solid transparent;border-radius:12px;background:none;color:var(--muted);cursor:pointer;font:600 12px/1.25 "IBM Plex Sans",sans-serif;transition:opacity .3s,background .2s}
 .shaft:hover:not(:disabled){background:var(--thover)}
 .shaft.on{border-color:var(--hborder);background:var(--chip-bg);color:var(--head)}

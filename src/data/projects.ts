@@ -410,6 +410,77 @@ export const projects: Project[] = [
   }
  },
  {
+  "id": "hetio",
+  "dig": "A 97% AUROC looked great until I hid whole diseases. Shuffling who treats what flipped the gain over popularity from +0.12 to −0.12.",
+  "short": "Drug Repurposing",
+  "dom": "life",
+  "tag": "Independent research · Nov–Dec 2026",
+  "n": "Drug Repurposing on a Biomedical Knowledge Graph",
+  "d": "An honest test bench for finding new uses for existing drugs on Hetionet (47,031 nodes, 2.25M edges), showing how the usual headline accuracy drops sharply on diseases the model has never seen.",
+  "big": "33%",
+  "bl": "true drug in the top 10 on unseen diseases, vs 21% for a popularity baseline",
+  "hl": [
+    "Leakage-safe, path-based pipeline (a simplified take on Project Rephetio) with 17 automated tests",
+    "Found and fixed a subtle leak: one feature saw its own answer in training (mean 1.84 on train vs 1.33 on test pairs). After the fix both matched (1.31 vs 1.34)",
+    "Random split: true drug in the top 100 of 1,552 for 83% of held-out pairs, against 46% for popularity. On 77 unseen diseases the top-10 gain over popularity is about +0.12 (95% interval 0.04 to 0.20)",
+    "Shuffled-label control flips that gain to −0.12, so the signal is real. Compounds with no known treatment (38% of cases) stay close to chance",
+    "Ranked candidates for 60 diseases with no known treatment, each with a confidence tier and evidence trail. 11 of 22 sampled picks had literature or trial support",
+    "Everything is a hypothesis for expert review, not a clinical recommendation. A GraphSAGE model I also tried did not beat the simple baselines, so it is not in the results"
+  ],
+  "sk": [
+    "ml",
+    "gnn",
+    "rai"
+  ],
+  "ch": [
+    "Python",
+    "scikit-learn",
+    "SciPy",
+    "PyTorch Geometric",
+    "pytest"
+  ],
+  "flow": [
+    {
+      "n": "Graph & task",
+      "c": [
+        "Hetionet: 47,031 nodes, 2.25M edges",
+        "755 known treatments",
+        "212,624 drug–disease pairs"
+      ]
+    },
+    {
+      "n": "Leakage-safe features",
+      "c": [
+        "Path-based features, Rephetio-style",
+        "17 automated tests",
+        "!Self-answer leak found and fixed"
+      ]
+    },
+    {
+      "n": "Three evaluations",
+      "c": [
+        "Random split",
+        "Whole diseases held out",
+        "!Shuffled-label control",
+        "Popularity baseline"
+      ]
+    },
+    {
+      "n": "Findings & candidates",
+      "c": [
+        "!Top-10: 33% vs 21% on unseen diseases",
+        "Fails on compounds with no known use",
+        "60 diseases ranked with evidence trail",
+        "11 of 22 sampled picks supported"
+      ]
+    }
+  ],
+  "link": {
+    "label": "GitHub repository",
+    "href": "https://github.com/AikyaKumar/hetionet-drug-repurposing"
+  }
+ },
+ {
   "id": "orbit",
   "dig": "A plot isn't proof. I added GEO-stability and Galileo-period checks, plus flags for stale data.",
   "short": "Orbit Explorer",
