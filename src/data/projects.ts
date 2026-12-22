@@ -413,7 +413,7 @@ export const projects: Project[] = [
   "id": "hetio",
   "dig": "A 97% AUROC looked great until I hid whole diseases. Shuffling who treats what flipped the gain over popularity from +0.12 to −0.12.",
   "short": "Drug Repurposing",
-  "dom": "life",
+  "dom": "bio",
   "tag": "Independent research · Nov–Dec 2026",
   "n": "Drug Repurposing on a Biomedical Knowledge Graph",
   "d": "An honest test bench for finding new uses for existing drugs on Hetionet (47,031 nodes, 2.25M edges), showing how the usual headline accuracy drops sharply on diseases the model has never seen.",

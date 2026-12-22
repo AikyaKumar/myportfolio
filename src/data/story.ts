@@ -9,6 +9,7 @@ export const DOMAINS: { id: DomainId; n: string; e: string }[] = [
   { id: 'air', n: 'Aviation', e: '✈️' },
   { id: 'space', n: 'Space', e: '🪐' },
   { id: 'life', n: 'Life sciences', e: '🧬' },
+  { id: 'bio', n: 'Biomedical', e: '💊' },
   { id: 'rai', n: 'Finance & risk', e: '🏦' },
   { id: 'data', n: 'Data & cloud', e: '☁️' },
   { id: 'nlp', n: 'Sports & NLP', e: '⚽' },
@@ -25,10 +26,10 @@ export const SKILLS: { id: SkillId; n: string }[] = [
 
 export const KIT: [string, number, string[]][] = [
   ['Languages & Core', 1, ['Python', 'SQL', 'PySpark']],
-  ['ML & Graph AI', 2, ['PyTorch', 'PyTorch Geometric', 'scikit-learn', 'XGBoost', 'FLAML AutoML', 'NetworkX', 'SHAP', 'LIME']],
+  ['ML & Graph AI', 2, ['PyTorch', 'PyTorch Geometric', 'scikit-learn', 'SciPy', 'XGBoost', 'FLAML AutoML', 'NetworkX', 'SHAP', 'LIME']],
   ['GenAI & NLP', 3, ['Hugging Face', 'RoBERTa', 'GPT-4o mini', 'PaddleOCR', 'NVIDIA NeMo Retriever', 'LLM agents']],
   ['Data & MLOps', 4, ['Databricks', 'Azure ML', 'Delta Lake', 'Unity Catalog', 'Azure Data Factory', 'dbt', 'BigQuery', 'Vertex AI', 'Kafka']],
-  ['Tools & Delivery', 5, ['Docker', 'Git', 'Streamlit', 'Tableau', 'Azure DevOps', 'MongoDB']],
+  ['Tools & Delivery', 5, ['Docker', 'Git', 'pytest', 'Streamlit', 'Tableau', 'Azure DevOps', 'MongoDB']],
 ];
 
 export const HEADLINE_WORDS = ['flight networks', '~300M bookings', 'satellite orbits', 'scientific papers', 'messy logs'];
@@ -41,8 +42,8 @@ export const CHAPTERS: Chapter[] = [
     sub: 'B.E. Telecommunications Engineering · Sri Siddhartha Institute of Technology',
     logo: 'logo-ssit.png', e: 'SSIT', badge: 'Graduated',
     tx: 'Signals, probability and network theory taught me to find structure in noise. The same instinct drives my work on graphs today.',
-    stats: [['8.6', 'CGPA out of 10'], ['O', 'grade, final-year IoT project']],
-    ul: ['Linear algebra, probability, network theory, signal processing and pattern recognition', 'Final-year IoT environmental monitoring project, graded O'],
+    stats: [['8.6', 'CGPA out of 10'], ['Outstanding', 'grade (“O”), final-year IoT project']],
+    ul: ['Linear algebra, probability, network theory, signal processing and pattern recognition', 'Final-year IoT environmental monitoring project, graded O (Outstanding)'],
   },
   {
     leg: 'Sep 2022 – Sep 2024', place: 'Hyderabad, India', title: 'First real altitude',
