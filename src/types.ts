@@ -16,7 +16,7 @@ export interface Project {
   flow: FlowStep[];
   link: { label: string; href: string };
 }
-export type DomainId = 'air' | 'space' | 'life' | 'rai' | 'data' | 'nlp';
+export type DomainId = 'air' | 'space' | 'life' | 'bio' | 'rai' | 'data' | 'nlp';
 export type SkillId = 'gnn' | 'ml' | 'mlops' | 'genai' | 'rai' | 'de';
 export interface Chapter {
   leg: string; place: string; title: string; sub: string;
